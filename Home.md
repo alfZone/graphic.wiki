@@ -13,34 +13,41 @@ The `testGraphics.php` file is an example of using the class.
 
  To create an object use
 
-`//Create the class`
+`//Class constructor`
 
 `$gr = new GraphicGoogle();`
 
-## Google configurations
+## Google Graphics configurations
 
-All configuratons are made using the google graphics rules
+All settings are done using google graphics rules
 
-`//send the options for the graphic - see google graphics for more details
+`//send options to chart - see google charts for details`
 
-$opt="{
-  title: 'As minhas atividades',
-  is3D: true,
-}";
-$gr->setOptions($opt);`
+`$opt="{`
+  `title: 'As minhas atividades',`
+  `is3D: true,`
+`}";`
+`$gr->setOptions($opt);`
 
-The google graphics js libery is mandatory and can be include os de <head> fo de HTML page.
+## Add google js library
+
+The google graphics js library is mandatory and has to be included in the HTML page.
 
 `<?php echo $gr->includes(); ?>`
 
-The date can be read directely from a json web service. The next exemple show the conection to a web service and the use of field "name" and de value "num".
+## Sending the data
+
+Data can be sent directly from a web service which responds in json format. The following example shows connecting to a web service and using the field "name" as a label and the value "num" as a value.
 
 ### json webservice
 
 `[{"num":"360","name":"Administrator","numElements":17},{"num":"1478","name":"António José Lira Ramos Fernandes"},{"num":"19","name":"Carla Gandra"},{"num":"193","name":"Dores P. Silva"},{"num":"163","name":"Graça Cruz"},{"num":"11","name":"Guilherme Martins"},{"num":"5","name":"Helena Rodrigues"},{"num":"1","name":"Luisa Castro"},{"num":"4","name":"Maria Fernanda Martins da Silva"},{"num":"211","name":"Maria Humberto"},{"num":"57","name":"Maria Lima Ferreira"},{"num":"4","name":"Marília Vilas Boas "},{"num":"7","name":"Paulo Jorge Domingues"},{"num":"10","name":"Rafaela Afonso"},{"num":"28","name":"Ricardo Afonso"},{"num":"1","name":"Rosa Pires"},{"num":"5","name":"Sérgio Silva"}]`
 
-`//send the data using json web service`
+`//Getting data using web service with json format`
 `$gr->getDataJson("https://esmonserrate.org/public//stats/criadores","name","num");`
+
+
+
 
 The chart is draw using a specific method for each tipe of char. On the above example we draw a pie chart
 
