@@ -117,12 +117,12 @@ The chart is drawn using a method specific to each chart type. In the following 
 `<div id="piechart" style="width: 900px; height: 500px;"></div>`
 
 the other method for charts are:
-`* + barchart($id) - draws a bar chart with the given data and as per the given options. $id is the HTML id`
-   `+ candlestickChar($id) - draws a candlestick chart with the given data and according to the given options. $id is the HTML code`
-   `+ comboChart($id) - Draws a combo tchart with the given data and according to the given options. $id is the HTML code`
-   `+ corechart($id) - draws a area chart with the given data and according to the given options. $id is the HTML code`
-   `+ gauge($id) - draws a graph with pressure gauges with the given data and according to the given options. $id is the HTML code`
-   `+ piechart($id) - draws a pie chart with the given data and as per the given options. $id is the HTML id`
+* `+ barchart($id)` - draws a bar chart with the given data and as per the given options. $id is the HTML id
+* `+ candlestickChar($id)` - draws a candlestick chart with the given data and according to the given options. $id is the HTML code
+* `+ comboChart($id)` - Draws a combo tchart with the given data and according to the given options. $id is the HTML code
+* `+ corechart($id)` - draws a area chart with the given data and according to the given options. $id is the HTML code
+* `+ gauge($id)` - draws a graph with pressure gauges with the given data and according to the given options. $id is the HTML code
+* `+ piechart($id)` - draws a pie chart with the given data and as per the given options. $id is the HTML id
 
 
 
