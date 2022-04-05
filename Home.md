@@ -66,6 +66,39 @@ If we want to draw a graph with multiple series, data can be acquired using the 
 
 `[{"created_by":"62","name":"Administrator","Três Anos antes":"63","Dois Anos antes":"63","Ultimo Ano":"67","Ano Atual":"4","numElements":17},{"created_by":"67","name":"António José Lira Ramos Fernandes","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"73","Ano Atual":"23"},{"created_by":"70","name":"Guilherme Martins","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"0","Ano Atual":"0"},{"created_by":"72","name":"Maria Fernanda Martins da Silva","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"0","Ano Atual":"0"},{"created_by":"73","name":"Helena Rodrigues","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"0","Ano Atual":"0"},{"created_by":"75","name":"Paulo Jorge Domingues","Três Anos antes":"1","Dois Anos antes":"1","Ultimo Ano":"0","Ano Atual":"0"},{"created_by":"76","name":"Luisa Castro","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"0","Ano Atual":"0"},{"created_by":"77","name":"Maria Humberto","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"0","Ano Atual":"0"},{"created_by":"80","name":"Graça Cruz","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"0","Ano Atual":"0"},{"created_by":"81","name":"Maria Lima Ferreira","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"0","Ano Atual":"0"},{"created_by":"82","name":"Sérgio Silva","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"0","Ano Atual":"0"},{"created_by":"83","name":"Carla Gandra","Três Anos antes":"2","Dois Anos antes":"2","Ultimo Ano":"9","Ano Atual":"0"},{"created_by":"106","name":"Dores P. Silva","Três Anos antes":"61","Dois Anos antes":"61","Ultimo Ano":"35","Ano Atual":"0"},{"created_by":"107","name":"Marília Vilas Boas ","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"4","Ano Atual":"0"},{"created_by":"108","name":"Rafaela Afonso","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"6","Ano Atual":"4"},{"created_by":"110","name":"Rosa Pires","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"0","Ano Atual":"1"},{"created_by":"111","name":"Ricardo Afonso","Três Anos antes":"0","Dois Anos antes":"0","Ultimo Ano":"15","Ano Atual":"13"}]`
 
+### Create a graphc with a pivot table
+
+If we want to cross series in a table, we don't need to pre-prepare the json file. We send the $col parameter that corresponds to the value we want in the columns and the class builds the pivot table.
+
+**json webservice**
+
+`[
+{"dataMes":"2022-04","title":"Notícias e Eventos","num":"6","numElements":24},
+{"dataMes":"2022-03","title":"Notícias e Eventos","num":"10"},
+{"dataMes":"2022-03","title":"Oferta formativa","num":"4"},
+{"dataMes":"2022-03","title":"Aplicações","num":"1"},
+{"dataMes":"2022-02","title":"Documentos","num":"1"},
+{"dataMes":"2022-02","title":"Biblioteca Escolar","num":"1"},
+{"dataMes":"2022-02","title":"Notícias e Eventos","num":"13"},
+{"dataMes":"2022-02","title":"SPO","num":"1"},
+{"dataMes":"2022-02","title":"Aplicações","num":"1"},
+{"dataMes":"2022-01","title":"Biblioteca Escolar","num":"2"},
+{"dataMes":"2022-01","title":"Notícias e Eventos","num":"4"},
+{"dataMes":"2022-01","title":"Aplicações","num":"1"},
+{"dataMes":"2021-12","title":"Biblioteca Escolar","num":"1"},
+{"dataMes":"2021-12","title":"Notícias e Eventos","num":"15"},
+{"dataMes":"2021-12","title":"Oferta formativa","num":"1"},
+{"dataMes":"2021-11","title":"Documentos","num":"11"},
+{"dataMes":"2021-11","title":"Notícias e Eventos","num":"15"},
+{"dataMes":"2021-11","title":"Oferta formativa","num":"41"},
+{"dataMes":"2021-11","title":"Equipa de Avaliação Interna e Promoção da Qualidade (EAIPQ)","num":"8"},
+{"dataMes":"2021-11","title":"Aplicações","num":"14"},
+{"dataMes":"2021-11","title":"Contactos","num":"9"},
+{"dataMes":"2021-10","title":"Biblioteca Escolar","num":"5"},
+{"dataMes":"2021-10","title":"Notícias e Eventos","num":"13"},
+{"dataMes":"2021-09","title":"Notícias e Eventos","num":"6"}
+]`
+
 ## draw the graph
 
 The chart is drawn using a method specific to each chart type. In the following example, we draw a pie chart
