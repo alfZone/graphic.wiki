@@ -108,7 +108,7 @@ If we want to cross series in a table, we don't need to pre-prepare the json fil
 `[['dataMes','Notícias e Eventos','Oferta formativa','Aplicações','Documentos','Biblioteca Escolar','SPO','Equipa de Avaliação Interna e Promoção da Qualidade (EAIPQ)','Contactos'],['2022-04',6,0,0,0,0,0,0,0],['2022-03',10,4,1,0,0,0,0,0],['2022-02',13,0,1,1,1,1,0,0],['2022-01',4,0,1,0,2,0,0,0],['2021-12',15,1,0,0,1,0,0,0],['2021-11',15,41,14,11,0,0,8,9],['2021-10',13,0,0,0,5,0,0,0],['2021-09',6,0,0,0,0,0,0,0]]);`
 
 
-## draw the graph
+## Draw the graph
 
 The chart is drawn using a method specific to each chart type. In the following example, we draw a pie chart
 
