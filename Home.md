@@ -27,6 +27,7 @@ All settings are done using google graphics rules
   `title: 'As minhas atividades',`
   `is3D: true,`
 `}";`
+
 `$gr->setOptions($opt);`
 
 ## Add google js library
@@ -44,6 +45,7 @@ Data can be sent directly from a web service which responds in json format. The 
 `[{"num":"360","name":"Administrator","numElements":17},{"num":"1478","name":"António José Lira Ramos Fernandes"},{"num":"19","name":"Carla Gandra"},{"num":"193","name":"Dores P. Silva"},{"num":"163","name":"Graça Cruz"},{"num":"11","name":"Guilherme Martins"},{"num":"5","name":"Helena Rodrigues"},{"num":"1","name":"Luisa Castro"},{"num":"4","name":"Maria Fernanda Martins da Silva"},{"num":"211","name":"Maria Humberto"},{"num":"57","name":"Maria Lima Ferreira"},{"num":"4","name":"Marília Vilas Boas "},{"num":"7","name":"Paulo Jorge Domingues"},{"num":"10","name":"Rafaela Afonso"},{"num":"28","name":"Ricardo Afonso"},{"num":"1","name":"Rosa Pires"},{"num":"5","name":"Sérgio Silva"}]`
 
 `//Getting data using web service with json format`
+
 `$gr->getDataJson("https://esmonserrate.org/public//stats/criadores","name","num");`
 
 
