@@ -70,6 +70,10 @@ If we want to draw a graph with multiple series, data can be acquired using the 
 
 If we want to cross series in a table, we don't need to pre-prepare the json file. We send the $col parameter that corresponds to the value we want in the columns and the class builds the pivot table.
 
+`$gr->getDataJson("https://esmonserrate.org/public//stats/artigos/meses/seccao","dataMes","num","title");`
+
+![area pivot](https://github.com/alfZone/graphics/blob/main/images/area.JPG)
+
 **json webservice**
 
 `[
@@ -98,6 +102,11 @@ If we want to cross series in a table, we don't need to pre-prepare the json fil
 {"dataMes":"2021-10","title":"Notícias e Eventos","num":"13"},
 {"dataMes":"2021-09","title":"Notícias e Eventos","num":"6"}
 ]`
+
+**pivot table**
+
+`[['dataMes','Notícias e Eventos','Oferta formativa','Aplicações','Documentos','Biblioteca Escolar','SPO','Equipa de Avaliação Interna e Promoção da Qualidade (EAIPQ)','Contactos'],['2022-04',6,0,0,0,0,0,0,0],['2022-03',10,4,1,0,0,0,0,0],['2022-02',13,0,1,1,1,1,0,0],['2022-01',4,0,1,0,2,0,0,0],['2021-12',15,1,0,0,1,0,0,0],['2021-11',15,41,14,11,0,0,8,9],['2021-10',13,0,0,0,5,0,0,0],['2021-09',6,0,0,0,0,0,0,0]]);`
+
 
 ## draw the graph
 
