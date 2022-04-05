@@ -9,20 +9,25 @@ The `testGraphics.php` file is an example of using the class.
 
 ![Exemple](https://github.com/alfZone/graphics/blob/main/images/graphics.png)
 
+## Create object
 
  To create an object use
 
 `//Create the class
+
 $gr = new GraphicGoogle();`
+
+## Google configurations
 
 All configuratons are made using the google graphics rules
 
-`//send the options for the graphic - see google graphics for more details`
-`$opt="{`
-  `title: 'As minhas atividades',`
-  `is3D: true,`
-`}";`
-`$gr->setOptions($opt);`
+`//send the options for the graphic - see google graphics for more details
+
+$opt="{
+  title: 'As minhas atividades',
+  is3D: true,
+}";
+$gr->setOptions($opt);`
 
 The google graphics js libery is mandatory and can be include os de <head> fo de HTML page.
 
