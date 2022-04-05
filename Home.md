@@ -13,9 +13,9 @@ The `testGraphics.php` file is an example of using the class.
 
  To create an object use
 
-`//Create the class
+`//Create the class`
 
-$gr = new GraphicGoogle();`
+`$gr = new GraphicGoogle();`
 
 ## Google configurations
 
