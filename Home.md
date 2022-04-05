@@ -47,11 +47,12 @@ Data can be sent directly from a web service which responds in json format. The 
 `$gr->getDataJson("https://esmonserrate.org/public//stats/criadores","name","num");`
 
 
+## draw the graph
 
-
-The chart is draw using a specific method for each tipe of char. On the above example we draw a pie chart
+The chart is drawn using a method specific to each chart type. In the following example, we draw a pie chart
 
 `<?php echo $gr->piechart('piechart'); ?> `
+
 `<div id="piechart" style="width: 900px; height: 500px;"></div>`
 
 
