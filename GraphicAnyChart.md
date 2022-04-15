@@ -5,9 +5,9 @@ All settings are done from Any Chart graphics options according to:
 
 `https://www.anychart.com/`
 
-The `testGraphics.php` file is an example of using the class.
+The `testGraphics2.php` file is an example of using the class.
 
-![Exemple](https://github.com/alfZone/graphics/blob/main/images/graphics.png)
+![Exemple](https://github.com/alfZone/graphic/blob/main/images/textCloud.JPG)
 
 ## Create object
 
